@@ -3,6 +3,10 @@
 A Streamlit dashboard comparing recorded football-player market valuations with
 estimates from a Random Forest model.
 
+## Try it online
+
+Open the public app: https://moneyball-bargain-finder.streamlit.app/
+
 ## Run locally
 
 ```powershell
